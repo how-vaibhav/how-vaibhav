@@ -25,16 +25,8 @@
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="YouTube" height="35" width="35" />
   </a>
   &nbsp;
-  <a href="https://www.reddit.com/u/how_vaibhav/s/Ce9FHMJEsR" target="_blank">
-    <img src="https://cdn.simpleicons.org/reddit/FF4500" alt="Reddit" height="35" width="35" />
-  </a>
-  &nbsp;
   <a href="https://discord.com/users/how_vaibhav" target="_blank">
     <img src="https://cdn.simpleicons.org/discord/5865F2" alt="Discord" height="35" width="35" />
-  </a>
-  &nbsp;
-  <a href="https://www.facebook.com/share/16eZ57s7kU/" target="_blank">
-    <img src="https://cdn.simpleicons.org/facebook/1877F2" alt="Facebook" height="35" width="35" />
   </a>
 </p>
 
